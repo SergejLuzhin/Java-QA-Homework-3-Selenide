@@ -15,13 +15,10 @@ public class DataProvider {
     public static Stream<Arguments> providerYMtestCatalog(){
         return Stream.of(
                 Arguments.of(
-                        "Электроника",                       // String category
-                        "Ноутбуки",                                     // String subcategory
-                        10000,                                          // int minPrice
-                        20000,                                          // int maxPrice
-                        Arrays.asList("Lenovo", "HP"),                  // List<String> brands
-                        0,                                              // int indexOfCheckedElement
-                        12                                              // int checkedProductAmount
+                        "Электроника",           // String category
+                        "Мобильные телефоны",               // String subcategory
+                        Arrays.asList("Apple"),             // List<String> brands
+                        Arrays.asList("iPhone")             // List<String> subbrands
                 )
         );
     }

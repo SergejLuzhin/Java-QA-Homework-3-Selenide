@@ -25,8 +25,8 @@ public class BaseTests {
     public void option(){
         Configuration.timeout = testProperties.defaultTimeout();
         Configuration.browser = "chrome";
-        Configuration.browserSize = "1920x1080";
-        Configuration.pageLoadStrategy = "eager";
+        Configuration.browserSize = "1600x900";
+        Configuration.pageLoadStrategy = "normal";
 
         /*ChromeOptions options = new ChromeOptions();
         options.addArguments("--disable-extensions");
